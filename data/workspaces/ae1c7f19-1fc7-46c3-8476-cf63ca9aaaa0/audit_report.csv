@@ -1,0 +1,7 @@
+software_name,department,installed_count,entitled_license_count,license_cost,over_licensed,under_licensed,unused,potential_savings,potential_penalty
+OfficeSuite,Finance,120,100,200.0,0,20,0,0.0,6000.0
+OfficeSuite,HR,30,50,200.0,20,0,20,4000.0,0.0
+DesignTool,Marketing,25,20,500.0,0,5,0,0.0,3750.0
+DesignTool,Engineering,40,35,500.0,0,5,0,0.0,3750.0
+DevIDE,Engineering,80,70,300.0,0,10,0,0.0,4500.0
+DevIDE,IT,15,20,300.0,5,0,5,1500.0,0.0

@@ -1,0 +1,11 @@
+{
+  "session_id": "b5c51842-1b4e-4b28-b9b4-765d3fb2bee5",
+  "user_id": "2fbdb2f6-f634-418d-9a55-ff0dc35423d8",
+  "user_goal": "Draft audit response for \n1) Microsoft Server and SQL\n2) Oracle installation compliance",
+  "created_at": "2026-04-22T00:20:57.728797",
+  "updated_at": "2026-04-22T00:21:31.793293",
+  "status": "failed",
+  "messages": [],
+  "todos": [],
+  "report": null
+}

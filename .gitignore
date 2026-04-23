@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/settings.json.bak
+.idea/
+*.swp
+*.swo
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# Generated files
+*.db
+*.sqlite3
+licensing_expert.db
+
+# Uploads (user data — never commit)
+uploads/
+*.pdf
+*.xlsx
+
+# Keep sample data
+!sample_data/
+
+# OS
+.DS_Store
+Thumbs.db

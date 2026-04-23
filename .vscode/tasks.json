@@ -1,0 +1,126 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "🚀 Start Server",
+      "type": "shell",
+      "command": "source .venv/bin/activate && python run.py --reload",
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "new",
+        "focus": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "🧪 Run Tests",
+      "type": "shell",
+      "command": "source .venv/bin/activate && python -m pytest tests/ -v --tb=short",
+      "group": "test",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "🧪 Run Tests with Coverage",
+      "type": "shell",
+      "command": "source .venv/bin/activate && python -m pytest tests/ -v --tb=short --cov=licensing_expert --cov-report=term-missing",
+      "group": "test",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "📦 Install Dependencies (UV)",
+      "type": "shell",
+      "command": "uv sync --all-extras",
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "📄 Generate Sample PDFs",
+      "type": "shell",
+      "command": "source .venv/bin/activate && python scripts/generate_sample_pdfs.py",
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "🦙 Start Ollama (llama3.2)",
+      "type": "shell",
+      "command": "ollama serve & sleep 2 && ollama pull llama3.2",
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "🔍 Type Check (mypy)",
+      "type": "shell",
+      "command": "source .venv/bin/activate && python -m mypy src/licensing_expert --ignore-missing-imports",
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "🧹 Format Code (ruff)",
+      "type": "shell",
+      "command": "source .venv/bin/activate && python -m ruff format src/ tests/",
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "📖 Open API Docs",
+      "type": "shell",
+      "command": "open http://localhost:8000/docs",
+      "group": "build",
+      "presentation": { "reveal": "silent" },
+      "problemMatcher": []
+    },
+    {
+      "label": "🌐 Start Frontend UI (Vite)",
+      "type": "shell",
+      "command": "cd frontend && pnpm dev",
+      "group": "build",
+      "presentation": { "reveal": "always", "panel": "new", "focus": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "🖥️ Open UI in Browser",
+      "type": "shell",
+      "command": "open http://localhost:3000",
+      "group": "build",
+      "presentation": { "reveal": "silent" },
+      "problemMatcher": []
+    },
+    {
+      "label": "🚀 Start Full Stack (Backend + Frontend)",
+      "dependsOn": ["🚀 Start Server", "🌐 Start Frontend UI (Vite)"],
+      "dependsOrder": "parallel",
+      "group": "build",
+      "presentation": { "reveal": "always", "panel": "new" },
+      "problemMatcher": []
+    }
+  ]
+}

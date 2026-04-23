@@ -1,0 +1,16 @@
+software_name,vendor,version,install_count,hostname,department,os,cpu_cores,cpu_type,users,install_date
+Microsoft 365 E3,Microsoft,2023,450,DESKTOP-*,All Departments,Windows 11,4,Intel Core i7,450,2023-01-15
+Microsoft 365 E5,Microsoft,2023,50,DESKTOP-EXEC-*,Executive,Windows 11,8,Intel Core i9,50,2023-01-15
+Microsoft SQL Server 2022,Microsoft,2022,8,SQL-PROD-01,IT,Windows Server 2022,32,Intel Xeon,0,2022-06-01
+Microsoft SQL Server 2022,Microsoft,2022,4,SQL-DEV-01,IT,Windows Server 2022,16,Intel Xeon,0,2022-06-01
+Microsoft Windows Server 2022,Microsoft,2022,24,WIN-SRV-*,IT,Windows Server 2022,16,Intel Xeon,0,2022-03-01
+IBM WebSphere Application Server,IBM,9.0.5,6,WAS-PROD-01,IT,Red Hat Linux 8,32,Intel Xeon,0,2021-09-01
+IBM WebSphere Application Server,IBM,9.0.5,2,WAS-DEV-01,IT,Red Hat Linux 8,16,Intel Xeon,0,2021-09-01
+IBM Db2 Advanced Edition,IBM,11.5,4,DB2-PROD-01,IT,Red Hat Linux 8,32,Intel Xeon,0,2021-09-01
+IBM MQ Advanced,IBM,9.3,3,MQ-PROD-01,IT,Red Hat Linux 8,16,Intel Xeon,0,2022-01-01
+Oracle Database Enterprise Edition,Oracle,19c,2,ORA-PROD-01,IT,Oracle Linux 8,32,Intel Xeon,0,2020-11-01
+Oracle Database Enterprise Edition,Oracle,19c,1,ORA-DEV-01,IT,Oracle Linux 8,16,Intel Xeon,0,2020-11-01
+Oracle Java SE,Oracle,17,320,DESKTOP-*,All Departments,Windows 11,4,Intel Core i7,320,2023-06-01
+SAP S/4HANA,SAP,2023,1,SAP-PROD-01,Finance,SUSE Linux 15,64,Intel Xeon,0,2022-04-01
+SAP BusinessObjects,SAP,4.3,1,BOBJ-PROD-01,Finance,Windows Server 2022,16,Intel Xeon,0,2022-04-01
+VMware vSphere Enterprise Plus,VMware,8.0,10,ESX-PROD-*,IT,VMware ESXi 8,32,Intel Xeon,0,2021-06-01

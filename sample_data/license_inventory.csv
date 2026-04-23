@@ -1,0 +1,15 @@
+product_name,vendor,license_type,quantity_owned,unit_cost_usd,contract_end,notes
+Microsoft 365 E3,Microsoft,Per User Subscription,500,36,2025-12-31,EA Agreement - 500 seats purchased
+Microsoft 365 E5,Microsoft,Per User Subscription,100,57,2025-12-31,EA Agreement - 100 seats purchased
+Microsoft SQL Server 2022 Standard,Microsoft,Server+CAL,10,899,2026-06-01,Perpetual license
+Microsoft SQL Server 2022 Enterprise,Microsoft,Per Core (2-pack),4,14256,2026-06-01,4 x 2-core packs = 8 cores covered
+Microsoft Windows Server 2022 Datacenter,Microsoft,Per Core (2-pack),48,6155,2026-06-01,48 x 2-core packs
+IBM WebSphere Application Server Network Deployment,IBM,PVU,5600,0,2024-09-01,Annual subscription - 5600 PVU
+IBM Db2 Advanced Edition,IBM,PVU,4480,0,2024-09-01,Annual subscription - 4480 PVU
+IBM MQ Advanced,IBM,PVU,2240,0,2024-09-01,Annual subscription - 2240 PVU
+Oracle Database Enterprise Edition,Oracle,Processor,6,47500,2025-11-01,6 processor licenses (perpetual)
+Oracle Java SE Universal Subscription,Oracle,Per Employee,500,15,2025-06-01,500 employee subscription
+SAP S/4HANA Professional User,SAP,Named User,50,3000,2025-04-01,50 professional users
+SAP S/4HANA Limited Professional,SAP,Named User,100,1500,2025-04-01,100 limited users
+SAP BusinessObjects BI Platform,SAP,Named User,25,2000,2025-04-01,25 named users
+VMware vSphere Enterprise Plus,VMware,Per CPU,20,4595,2025-06-01,20 CPU licenses

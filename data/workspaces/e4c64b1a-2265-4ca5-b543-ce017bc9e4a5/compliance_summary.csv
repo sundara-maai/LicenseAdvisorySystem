@@ -1,0 +1,6 @@
+Product,Department,Installed,Entitled,Status,Recommendation
+Product A,Engineering,56,120,Over‑licensed,Consider reducing licenses to installed count.
+Product B,Marketing,76,189,Over‑licensed,Consider reducing licenses to installed count.
+Product C,HR,58,57,Under‑licensed,Purchase additional licenses.
+Product D,Marketing,179,56,Under‑licensed,Purchase additional licenses.
+Product E,Finance,157,106,Under‑licensed,Purchase additional licenses.

@@ -1,0 +1,10 @@
+pandas>=2.0.0
+numpy
+requests
+beautifulsoup4
+pdfplumber>=0.10.0
+PyPDF2
+pytesseract
+pillow
+openpyxl
+pytest
