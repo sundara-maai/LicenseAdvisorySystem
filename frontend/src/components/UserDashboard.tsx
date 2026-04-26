@@ -46,24 +46,24 @@ export function UserDashboard({ session, auth }) {
     let currentSection = "";
 
     for (const line of lines) {
-      if (line.includes("Executive Summary:")) { 
+      if (line.match(/Executive Summary:/i)) { 
         currentSection = "executive"; 
-        sections.executive = line.replace(/^[-*]?\s*Executive Summary:/i, "").trim(); 
+        sections.executive = line.replace(/^.*?Executive Summary:\s*\**\s*/i, "").trim(); 
       }
-      else if (line.includes("Reconciliation Breakdown:")) { 
+      else if (line.match(/Reconciliation Breakdown:/i)) { 
         currentSection = "reconciliation"; 
-        sections.reconciliation = line.replace(/^[-*]?\s*Reconciliation Breakdown:/i, "").trim(); 
+        sections.reconciliation = line.replace(/^.*?Reconciliation Breakdown:\s*\**\s*/i, "").trim() + "\n"; 
       }
-      else if (line.includes("Licensing Logic Applied:")) { 
+      else if (line.match(/Licensing Logic Applied:/i)) { 
         currentSection = "logic"; 
-        sections.logic = line.replace(/^[-*]?\s*Licensing Logic Applied:/i, "").trim(); 
+        sections.logic = line.replace(/^.*?Licensing Logic Applied:\s*\**\s*/i, "").trim(); 
       }
-      else if (line.includes("Optimization Recommendations:")) { 
+      else if (line.match(/Optimization Recommendations:/i)) { 
         currentSection = "optimization"; 
-        sections.optimization = line.replace(/^[-*]?\s*Optimization Recommendations:/i, "").trim(); 
+        sections.optimization = line.replace(/^.*?Optimization Recommendations:\s*\**\s*/i, "").trim(); 
       }
-      else if (currentSection && line.trim()) {
-        sections[currentSection] += "\n" + line.trim();
+      else if (currentSection && line.trim() !== "") {
+        sections[currentSection] += "\n" + line;
       }
     }
     return sections;
