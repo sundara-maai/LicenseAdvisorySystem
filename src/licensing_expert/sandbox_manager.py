@@ -37,11 +37,20 @@ def create_sandbox(session_id: str) -> bool:
     subprocess.run([docker_cmd, "rm", "-f", container_name], capture_output=True)
 
     # Start a new detached container sleeping in the background
+    inventory_path = (BASE_DIR / "data" / "inventory").resolve()
+    rulebooks_path = (BASE_DIR / "data" / "rulebooks").resolve()
+    
+    # Ensure they exist so Docker doesn't crash on mount
+    inventory_path.mkdir(parents=True, exist_ok=True)
+    rulebooks_path.mkdir(parents=True, exist_ok=True)
+
     cmd = [
         docker_cmd, "run", "-d",
         "--name", container_name,
         "--network", "none", # Isolated network
         "-v", f"{session_dir.resolve()}:/workspace",
+        "-v", f"{inventory_path}:/workspace/inventory:ro",
+        "-v", f"{rulebooks_path}:/workspace/rulebooks:ro",
         "lcs-workbench:latest"
     ]
     

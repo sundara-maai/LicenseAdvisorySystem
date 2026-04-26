@@ -437,15 +437,14 @@ async def _run_agent_background(session_id: str):
                 # But we also do polling to get real sandbox files.
                 fname = event["data"]["filename"]
                 full_content = event["data"].get("content", event["data"].get("preview", ""))
-                preview = full_content[:300] if full_content else ""
                 if "files" not in sessions[session_id]:
                     sessions[session_id]["files"] = {}
-                sessions[session_id]["files"][fname] = preview
+                sessions[session_id]["files"][fname] = full_content
                 await sio.emit("file_write", {
                     "session_id": session_id,
                     "path": fname,
                     "filename": fname,
-                    "preview": preview,
+                    "preview": full_content,
                 }, room=session_id)
 
             elif event_type == "message":

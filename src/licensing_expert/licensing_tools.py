@@ -213,16 +213,15 @@ def search_vendor_licensing(
     """
     import os
     try:
-        from tavily import TavilyClient
-        client = TavilyClient(api_key=os.environ.get("TAVILY_API_KEY", ""))
-        results = client.search(
-            query=f"{vendor} software licensing {query}",
-            max_results=5,
-            search_depth="advanced",
-        )
+        from duckduckgo_search import DDGS
+        
+        search_query = f"{vendor} software licensing {query}"
+        results = DDGS().text(search_query, max_results=5)
+        
         content_parts = [f"# {vendor} Licensing Research\n\n**Query:** {query}\n"]
-        for r in results.get("results", []):
-            content_parts.append(f"## {r.get('title', 'Result')}\n**URL:** {r.get('url', '')}\n\n{r.get('content', '')}\n")
+        for r in results:
+            content_parts.append(f"## {r.get('title', 'Result')}\n**URL:** {r.get('href', '')}\n\n{r.get('body', '')}\n")
+            
         content = "\n".join(content_parts)
     except Exception as e:
         # Fallback: use built-in licensing knowledge

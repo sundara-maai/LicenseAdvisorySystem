@@ -47,3 +47,9 @@ uploads/
 # OS
 .DS_Store
 Thumbs.db
+
+# Custom Ignore
+data/
+test_output*.txt
+run-*.json
+

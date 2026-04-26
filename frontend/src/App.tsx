@@ -1,8 +1,10 @@
 import { useState, useEffect } from "react";
 import axios from "axios";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { ChatPanel } from "./components/ChatPanel";
 import { TaskComputer } from "./components/TaskComputer";
 import { AuthPage } from "./components/AuthPage";
+import { UserDashboard } from "./components/UserDashboard";
 import { useSession } from "./hooks/useSession";
 import { useAuth } from "./hooks/useAuth";
 
@@ -64,8 +66,8 @@ export default function App() {
     return <AuthPage auth={auth} />;
   }
 
-  // ── Main app (authenticated) — 3-column layout ──
-  return (
+// ── Main app (authenticated) — 3-column layout ──
+  const AdminLayout = () => (
     <div className="app-layout">
       {/* ── Left Sidebar ── */}
       {sidebarOpen && (
@@ -304,5 +306,14 @@ export default function App() {
         <TaskComputer session={session} />
       )}
     </div>
+  );
+
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<UserDashboard session={session} auth={auth} />} />
+        <Route path="/admin" element={<AdminLayout />} />
+      </Routes>
+    </BrowserRouter>
   );
 }

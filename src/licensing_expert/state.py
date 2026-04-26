@@ -55,12 +55,7 @@ class DeepAgentState(TypedDict):
     # Values are raw bytes — not serialised to JSON
     uploaded_files: dict[str, bytes]
 
-    # OpenLicenseClaw Sandboxing attributes
     current_plan: str
     vendor_research: str
-    sandbox_logs: list[str]
-    critic_feedback: str
-    # OpenLicenseClaw Sandboxing attributes
-    current_plan: str
     sandbox_logs: list[str]
     critic_feedback: str
